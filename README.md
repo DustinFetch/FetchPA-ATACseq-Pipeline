@@ -17,7 +17,7 @@ Each script is interactive: it collects all user settings upfront, and once conf
 
 ## Workflow overview
 
-!\[FetchPA workflow diagram](images/workflow\_diagram.png)
+![FetchPA workflow diagram](images/workflow_diagram.png)
 
 *Workflow of FetchPA. FetchPA inputs include either local .fastq files or data from public
 repositories available via SRA/PRJNA accession numbers Input and settings are configured and saved in a “run
