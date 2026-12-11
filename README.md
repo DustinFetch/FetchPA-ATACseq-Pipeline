@@ -209,7 +209,7 @@ Because the differential results and VST matrix are already stored, most plots a
 
 
 
-!\[Example FetchPA explorer output](images/example\_output\_figure.png)
+![Example FetchPA explorer output](images/example_output_figure.png)
 
 \*Representative outputs of FetchPA. a, fragment size distribution plot from a single ATAC-Seq library;
 b, .bigwig visualization of individual replicates; c, principal component analyses plot for all samples in the dataset
